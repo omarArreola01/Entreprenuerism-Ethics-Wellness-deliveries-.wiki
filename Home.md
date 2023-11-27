@@ -25,8 +25,8 @@ C. External opportunities that exist\
 \
 Some external activities that exist can be collaborating with local gyms and trainers to create a workout routine and meal plan with the food and services we provide. We could also partner with fitness brands like Nike, Adidas, etc to provide opportunities to co-market their products. This can help tap into their customer base and enhance our brand. For funding, we can look into government grants, venture capital firms, and angel investors so we can provide our services in major cities first to expand our brand and develop a solid customer base. It would help scale out the business and find grants or loans for our business that align with our mission to promote health and wellness. Another external opportunity is to co-develop an app to track macros, workouts, and caloric intake. We can also work with businesses where people are usually in cubicles and not as mobile during the day to promote a healthier and more active lifestyle from funds we receive from government grants. We can give the companies promotion deals for the people who want to start and try our service before they become fully invested. This is so it can be easier to introduce people to our service and peek at what our service does to promote their health. \
 \
-D.Teams \
-D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths related to the formation of this startup tech company. Read this for a more detailed discussion and example. (write in full paragraphs not bullets)
+
+D. Teams - 
 
 Founder/CEO - Omar Arreola
 Omar Arreola is the CEO of our startup, bringing a strong blend of technical expertise and entrepreneurial spirit to the team. Currently pursuing a Bachelor's degree in Computer Science, Omar's passion for healthy living and technology led to the inception of our company.
