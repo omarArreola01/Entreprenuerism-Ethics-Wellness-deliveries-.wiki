@@ -1,4 +1,6 @@
 Welcome to the Entreprenuerism-Ethics-Wellness-deliveries- wiki! 
+
+
 Item 1: Business Plan
 A. The name of our company will be Wellness Deliveries \
 B. Long-Term Vision Statement\
