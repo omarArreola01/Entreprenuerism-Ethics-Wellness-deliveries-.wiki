@@ -1,5 +1,8 @@
 Welcome to the Entreprenuerism-Ethics-Wellness-deliveries- wiki! 
-Entreprenuerism & Ethics(Wellness deliveries) Project Group 7 Omar Arreola, Nick, Riya,Ngoc Here is the Link to our youtube video: https://www.youtube.com/watch?v=7sIagjzwX-Y
+
+Entreprenuerism & Ethics(Wellness deliveries) Project Group 7 Omar Arreola, Nick, Riya,Ngoc 
+
+Here is the Link to our youtube video: https://www.youtube.com/watch?v=7sIagjzwX-Y
 
 Item 1: Business Plan
 A. The name of our company will be Wellness Deliveries \
