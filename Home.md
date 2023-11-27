@@ -5,6 +5,7 @@ Entreprenuerism & Ethics(Wellness deliveries) Project Group 7 Omar Arreola, Nick
 Here is the Link to our youtube video: https://www.youtube.com/watch?v=7sIagjzwX-Y
 
 Item 1: Business Plan
+
 A. The name of our company will be Wellness Deliveries \
 B. Long-Term Vision Statement\
 Some of the goals for this business is to make sure we provide quality product, healthy food options, cost control, and make sure that we stay competitive with other services. 
