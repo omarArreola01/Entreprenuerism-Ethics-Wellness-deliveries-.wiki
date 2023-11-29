@@ -6,36 +6,36 @@ Here is the Link to our youtube video: https://www.youtube.com/watch?v=7sIagjzwX
 
 Item 1: Business Plan
 
-A. The name of our company will be Wellness Deliveries \
+A. The name of our company will be Wellness Deliveries 
+
 B. Long-Term Vision Statement\
 Some of the goals for this business is to make sure we provide quality product, healthy food options, cost control, and make sure that we stay competitive with other services. 
 This idea came from having a busy lifestyle and the hope to find a convenient service to satisfy the need to become more healthy. 
 Our purpose is that we want to make sure that customers are more likely to become repeat customers and use our other services. 
 We also want to make sure that it is convenient for customers to order our products and use them in their day-to-day routine. 
-With the equipment that can be ordered from our service, we have convenient workouts to promote a more healthy lifestyle.\
-List of key questions to guide the startup choices:\
+With the equipment that can be ordered from our service, we have convenient workouts to promote a more healthy lifestyle.
+
+List of key questions to guide the startup choices:
 What can we do to promote a healthy lifestyle?\
 Is it affordable and convenient to use this service?\
 What is hindering your own health goals?\
-We wish to help those to find a convenient and easier way to become more active and eat healthy. 
-In doing so it can promote a more positive and healthy lifestyle. 
-Hopefully, we can expand into more fitness-related equipment. \
-\
-C. External opportunities that exist\
-\
-Some external activities that exist can be collaborating with local gyms and trainers to create a workout routine and meal plan with the food and services we provide. We could also partner with fitness brands like Nike, Adidas, etc to provide opportunities to co-market their products. This can help tap into their customer base and enhance our brand. For funding, we can look into government grants, venture capital firms, and angel investors so we can provide our services in major cities first to expand our brand and develop a solid customer base. It would help scale out the business and find grants or loans for our business that align with our mission to promote health and wellness. Another external opportunity is to co-develop an app to track macros, workouts, and caloric intake. We can also work with businesses where people are usually in cubicles and not as mobile during the day to promote a healthier and more active lifestyle from funds we receive from government grants. We can give the companies promotion deals for the people who want to start and try our service before they become fully invested. This is so it can be easier to introduce people to our service and peek at what our service does to promote their health. \
-\
+We wish to help those to find a convenient and easier way to become more active and eat healthy.\
+In doing so it can promote a more positive and healthy lifestyle.\
+Hopefully, we can expand into more fitness-related equipment.
+
+C. External opportunities that exist
+
+Some external activities that exist can be collaborating with local gyms and trainers to create a workout routine and meal plan with the food and services we provide. We could also partner with fitness brands like Nike, Adidas, etc to provide opportunities to co-market their products. This can help tap into their customer base and enhance our brand. For funding, we can look into government grants, venture capital firms, and angel investors so we can provide our services in major cities first to expand our brand and develop a solid customer base. It would help scale out the business and find grants or loans for our business that align with our mission to promote health and wellness. Another external opportunity is to co-develop an app to track macros, workouts, and caloric intake. We can also work with businesses where people are usually in cubicles and not as mobile during the day to promote a healthier and more active lifestyle from funds we receive from government grants. We can give the companies promotion deals for the people who want to start and try our service before they become fully invested. This is so it can be easier to introduce people to our service and peek at what our service does to promote their health. 
+
 
 D. Teams - 
-
 
 Founder/CEO - Omar Arreola
 Omar Arreola is the CEO of our startup, bringing a strong blend of technical expertise and entrepreneurial spirit to the team. Currently pursuing a Bachelor's degree in Computer Science, Omar's passion for healthy living and technology led to the inception of our company.
 During his studies, Omar developed a deep understanding of software development and data analytics, which he applied to create a cutting-edge meal delivery and fitness tech platform, bringing a passion for health and wellness to the forefront of our mission. His vision is to leverage technology to simplify and enhance the way people approach nutrition and fitness. With a knack for problem-solving and innovation, Omar is dedicated to steering the company toward success.
 
 Chief Technology Officer - Nick Schmidt
-Nick Schmidt is the driving force behind the technical innovation that powers our company. Also pursuing a Bachelor's degree in Computer Science, Nick has demonstrated exceptional coding skills and a strong aptitude for system design and is a passionate leader in building innovative solutions.
-He is passionate about helping people live healthier and happier lives. His passion for technology-driven solutions and his commitment to enhancing the user experience position him as a visionary leader in our team.
+Nick Schmidt is the driving force behind the technical innovation that powers our company. Also pursuing a Bachelor's degree in Computer Science, Nick has demonstrated exceptional coding skills and a strong aptitude for system design and is a passionate leader in building innovative solutions.He is passionate about helping people live healthier and happier lives. His passion for technology-driven solutions and his commitment to enhancing the user experience position him as a visionary leader in our team.
 Nick's role as CTO involves leading the development team in building our meal delivery app, fitness equipment software, and other tech solutions that will drive our business forward.
 
 Chief Sales and Marketing Officer - Riya Pate
@@ -45,11 +45,11 @@ Her ability to leverage data-driven insights and her creative marketing strategi
 Chief Operations Officer - Ngan Pham
 Ngoc Ngan Pham leverages her strong organizational and project management skills to ensure our operations run seamlessly. Currently pursuing a Bachelor's degree in Computer Science, Ngoc is well-equipped to optimize our processes and keep our startup running efficiently.
 Her attention to detail and ability to streamline operations make her an invaluable asset to our organization. Ngoc is dedicated to ensuring that our meal delivery and fitness equipment operations are well-coordinated and deliver a high-quality experience to our customers.
-\
-In our team, we have four crucial members who make sure all problems and issues are tackled to provide the best products and services to our customers. \
-\
-E.Strategy \
-\
+
+In our team, we have four crucial members who make sure all problems and issues are tackled to provide the best products and services to our customers. 
+
+E.Strategy 
+
 For the next three to five years one of the main focuses of our company will be expanding our market. 
 This will be done by increasing our online presence by expanding to additional e-commerce platforms. 
 Another way of increasing our online presence is by establishing partnerships with fitness influencers or product endorsements or working with companies in our area and working out a special deal with their employees. 
@@ -59,13 +59,16 @@ Another thing we would like to make sure of is that all the food and meal prep i
 This is to ensure that all the products are obtained at a low cost but still able to maintain the quality and support local businesses. 
 The last Objective we have is to make sure that we maintain and engage with our customers. 
 This can be done by making a program that tracks customer response and makes sure that our customers are satisfied with our products. 
-Another way of going about customer retention is by having a loyalty program with gives an incentive for keeping our service and ordering our products. \
-\
+Another way of going about customer retention is by having a loyalty program with gives an incentive for keeping our service and ordering our products. 
+
 Item 1. F Slogan 
+
 Eat Well, Train Better, We Deliver.
-\
+
 Item 2: Cultural Policy 
+
 A. Core Values 
+
 At our company, we are dedicated to promoting holistic wellness through a range of services that prioritize the well-being of our customers. 
 This commitment is deeply ingrained in our core values, which serve as the guiding principles of our organization. 
 
@@ -102,12 +105,13 @@ We also fear falling behind the curve in terms of innovation. We want to be at t
 We believe that by creating a company culture that is supportive, inclusive, and innovative, we can better serve our customers and achieve our mission of helping people live healthier, happier lives.
 
 C. Summary: Summary in 6 words or less the company's culture
-Passionate dedication to holistic customer wellness.
-\
 
-Item 3: Ethics Policy
+Passionate dedication to holistic customer wellness.
+
+
+Item 3: Ethics Policy\
 3A. Core Items
-\
+
 The ethics policy for our company that sells meal prep and workout equipment will be outlined by principles and guidelines that the company and its employees should follow to ensure ethical behavior.
 I will give a list of the core items for our ethics policy which are integrity, honesty, quality, safety, employee rights, and customer privacy. 
 All employees will act with honesty and integrity when dealing with business. That would include accurate information on products and services. 
@@ -131,7 +135,7 @@ His insights into creating engaging, effective fitness equipment and building a 
 
 3. Tatiana Birgisson
 Tatiana Birgisson, the CEO and founder of MATI Energy, brings her entrepreneurial spirit and experience in creating healthy, natural energy drinks. Her expertise in the health and wellness industry, combined with her successful journey in building a health-focused brand, makes her an invaluable addition to our board. Her insights into product development, marketing strategies, and fostering a health-conscious community align well with our company's vision.
-\
+
 
 Item 4 - Experimentation & Priorities
 4 - Experimentation & Priorities
