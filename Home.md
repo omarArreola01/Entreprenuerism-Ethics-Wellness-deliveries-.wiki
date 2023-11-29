@@ -60,7 +60,7 @@ The last Objective we have is to make sure that we maintain and engage with our 
 This can be done by making a program that tracks customer response and makes sure that our customers are satisfied with our products. 
 Another way of going about customer retention is by having a loyalty program with gives an incentive for keeping our service and ordering our products. \
 \
-Item 1. F Slogan F. Slogan:
+Item 1. F Slogan 
 Eat Well, Train Better, We Deliver.
 \
 Item 2: Cultural Policy 
