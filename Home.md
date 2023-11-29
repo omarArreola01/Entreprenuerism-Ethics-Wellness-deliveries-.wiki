@@ -28,6 +28,7 @@ Some external activities that exist can be collaborating with local gyms and tra
 
 D. Teams - 
 
+
 Founder/CEO - Omar Arreola
 Omar Arreola is the CEO of our startup, bringing a strong blend of technical expertise and entrepreneurial spirit to the team. Currently pursuing a Bachelor's degree in Computer Science, Omar's passion for healthy living and technology led to the inception of our company.
 During his studies, Omar developed a deep understanding of software development and data analytics, which he applied to create a cutting-edge meal delivery and fitness tech platform, bringing a passion for health and wellness to the forefront of our mission. His vision is to leverage technology to simplify and enhance the way people approach nutrition and fitness. With a knack for problem-solving and innovation, Omar is dedicated to steering the company toward success.
